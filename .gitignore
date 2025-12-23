@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data / Artifacts 
+data/*.csv
+data/*.parquet
+artifacts/*.pkl
+artifacts/*.joblib
+artifacts/*.json
+artifacts/*.csv
+artifacts/*.png
+artifacts/*.log

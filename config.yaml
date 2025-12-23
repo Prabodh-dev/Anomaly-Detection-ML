@@ -1,0 +1,36 @@
+seed: 42
+
+paths:
+  artifacts_dir: "artifacts"
+  model_dir: "artifacts/models"
+  metrics_path: "artifacts/metrics.json"
+  sample_scoring_data: "artifacts/sample_scoring_data.csv"
+
+data:
+  mode: "synthetic"
+  csv_path: "data/your_data.csv"
+  label_col: null
+  synthetic:
+    n_rows: 15000
+    anomaly_rate: 0.03
+
+features:
+  use_columns: null
+  scaling: "standard"
+
+models:
+  zscore_threshold: 3.5
+  isolation_forest:
+    enabled: true
+    n_estimators: 300
+    contamination: 0.03
+
+  one_class_svm:
+    enabled: true
+    nu: 0.03
+    kernel: "rbf"
+    gamma: "scale"
+
+scoring:
+  top_k: 50
+  output_path: "artifacts/anomaly_report.csv"
